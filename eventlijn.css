@@ -42,3 +42,18 @@ a.secondary:focus-visible { outline: 3px solid #93b4ff; outline-offset: 2px; }
 }
 .event .actions { margin-top: 10px; }
 .event .actions .secondary { display: inline-block; padding: 7px 12px; font-size: 13px; text-decoration: none; }
+
+/* Compact app header and timeline when Event Line is opened from Sharon. */
+.in-sharon .shell { max-width: 60rem; padding-top: 12px; }
+.in-sharon .top { min-height: 48px; }
+.in-sharon .hero {
+  min-height: 0; padding: clamp(16px, 4vw, 28px); margin: 16px 0;
+  border: 1px solid #414253; border-radius: 14px; background: #20212e;
+  color: #f7f4ed; box-shadow: none; align-items: center;
+}
+.in-sharon .hero::before, .in-sharon .hero::after { display: none; }
+.in-sharon .hero h1 { margin: 0 0 8px; font-size: clamp(28px, 6vw, 48px); line-height: 1.05; letter-spacing: -.045em; }
+.in-sharon .hero .muted { color: #c1c0cf; }
+.in-sharon .hero .primary { background: var(--acid); color: #171921; }
+.in-sharon #returnToSharon { display: inline-flex; justify-content: center; align-items: center; }
+.in-sharon #returnToSharon::before { content: "‹"; color: #171921; font-size: 20px; }

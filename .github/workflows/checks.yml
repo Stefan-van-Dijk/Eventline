@@ -26,3 +26,10 @@ jobs:
         run: python3 tests/http_flows.py
       - name: Appaanmelding zonder cookies
         run: python3 tests/sharon_http.py
+
+      - name: Maak het Strato-installatiepakket
+        run: git archive --format=zip --output=Event-Line-Strato.zip HEAD -- .htaccess index.html eventlijn.css eventlijn.js openbaar.html openbaar.js assets api server integrations
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Event-Line-Strato
+          path: Event-Line-Strato.zip

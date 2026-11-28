@@ -9,6 +9,7 @@ if (window.parent !== window && document.referrer && new URLSearchParams(locatio
   const hostOrigin = new URL(document.referrer).origin;
   if (sharonHostOrigins.has(hostOrigin)) {
     sharonAccountOrigin = hostOrigin;
+    document.body.classList.add('in-sharon');
     const back = byId('returnToSharon');
     back.addEventListener('click', () => window.parent.postMessage({ type: 'eventline:return' }, hostOrigin));
     back.hidden = false;

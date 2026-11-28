@@ -56,4 +56,3 @@ a.secondary:focus-visible { outline: 3px solid #93b4ff; outline-offset: 2px; }
 .in-sharon .hero .muted { color: #c1c0cf; }
 .in-sharon .hero .primary { background: var(--acid); color: #171921; }
 .in-sharon #returnToSharon { display: inline-flex; justify-content: center; align-items: center; }
-.in-sharon #returnToSharon::before { content: "‹"; color: #171921; font-size: 20px; }

@@ -21,6 +21,14 @@
 
    PHP probeert verzending ook direct na relevante handelingen. De taak rapporteert hoeveel berichten wachten op herhaling. Succesvolle overdracht aan `mail()` betekent dat de mailserver het bericht heeft geaccepteerd. Controleer de daadwerkelijke aflevering met een echte mailbox.
 
+Controleer na het uploaden dat de pluginbestanden via HTTPS leesbaar zijn. Zowel
+[eventlijn.css](https://sharon.life/eventline/eventlijn.css) als
+[eventlijn.js](https://sharon.life/eventline/eventlijn.js) moeten HTTP 200 met hun
+eigen bestandstype teruggeven. Controleer bij HTTP 403 de leesrechten van deze
+publieke bestanden en de toegang tot hun map. Houd PHP-configuratie en data
+afgeschermd. GitHub Actions test de code. De PHP-installatie op sharon.life
+wordt bijgewerkt bij het uploaden van de releasebestanden.
+
 ## 3. Sharon optioneel inschakelen
 
 Volg `integrations/sharon/INSTALL.md` uit deze repository. In Event Line kan iemand na goedkeuring een privénotitie voor de eigen deelname naar Sharon meenemen. De gebruiker bevestigt de import in Sharon. Alleen titel, bezoekdag en locatie worden overgedragen. Besluiten, gegevens over de organisatie of aanvrager, evaluaties en spotlights blijven in Event Line.
